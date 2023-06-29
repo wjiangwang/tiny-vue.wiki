@@ -58,7 +58,8 @@ changelog:
 2. 点击右上方起草一个release
 <img width="557" alt="image" src="https://github.com/wjiangwang/tiny-vue/assets/39005591/ab616151-84aa-4509-9c59-49158fbec383">
 
-3. 可选择一个已存在的tag或者直接输入一个新的tag点击生成， 
+3. 选择或创建Tag
+- 可选择一个已存在的tag或者直接输入一个新的tag点击生成
 - Tag名称采用`cli版本号-日期`的形式,例如`v1.0.0-2023/06/29`  
 - `Target`选择目标分支，对于tiny-cli就是`dev`分支
 <img width="514" alt="image" src="https://github.com/wjiangwang/tiny-vue/assets/39005591/5054aa46-70a1-491e-9f67-c199664ff1e2">
@@ -73,3 +74,6 @@ changelog:
 - 自动生成release notes来源依赖于每次PR的标签。所以需要确保**每次的PR我们都要打上合适的标签**
 - 自动生成release notes内容依赖于每次PR的标题。需要我们提PR时规范填写PR标题最好**按照[commit message](https://github.com/conventional-changelog/commitlint)的规范填写**，一次PR别提交太多内容，最好只提交一种相关的修改。
 - release的发布间隔可采用定期的方式，比如每月更新一次或者在有重大新特性发布后更新
+## 相关链接
+- https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases
+- https://github.com/conventional-changelog/commitlint/tree/master/@commitlint/config-conventional#type-enum
